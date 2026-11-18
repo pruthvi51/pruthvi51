@@ -9,14 +9,14 @@
 
 ## 🚀 Unified Healthcare Data Platform Portfolio
 
-| Repository | Focus & Core Engine | Key Measured Results | Technical Paper |
-|---|---|---|---|
-| [**CareLake**](https://github.com/pruthvi51/carelake) | **Medallion Lakehouse**<br>`PySpark Bronze · dbt · DuckDB · Iceberg` | **7.2x faster** queries vs SQLite; **4.8x** vs Pandas; **99.8%** leakage reduction | [PDF](https://github.com/pruthvi51/carelake/blob/main/paper/carelake_technical_report.pdf) |
-| [**TenantFlow**](https://github.com/pruthvi51/tenantflow) | **Multi-Tenant Orchestration**<br>`PySpark Core · Airflow · Dynamic DSL` | **12 Hospitals**; **10M+ daily records**; Onboarding **2 hrs** (vs 3 wks); **+34%** Spark efficiency | [PDF](https://github.com/pruthvi51/tenantflow/blob/main/paper/tenantflow_architecture_paper.pdf) |
-| [**ReconX**](https://github.com/pruthvi51/reconx) | **Data Reconciliation Engine**<br>`PySpark Diff · SQLGlot AST (5 Dialects)` | **50M+ rows in <90s**; **100% precision & recall** across 12 faults; **-85%** manual overhead | [PDF](https://github.com/pruthvi51/reconx/blob/main/paper/reconx_technical_report.pdf) |
-| [**SQLSage**](https://github.com/pruthvi51/sqlsage) | **Enterprise NL-to-SQL Agent**<br>`AST Grammar Masking · Steiner Trees` | **84.2% accuracy**; **0% hallucinations**; **68% context reduction**; **41% repair rate** | [PDF](https://github.com/pruthvi51/sqlsage/blob/main/paper/sqlsage_architecture_paper.pdf) |
-| [**DocForge**](https://github.com/pruthvi51/docforge) | **Clinical Document Intelligence**<br>`Deterministic Cascades · FHIR R4` | **91.4% F1-score**; **-73% clinician review** via Platt calibration; **500k+ pages/mo** | [PDF](https://github.com/pruthvi51/docforge/blob/main/paper/docforge_architecture_paper.pdf) |
-| [**Infra Stack**](https://github.com/pruthvi51/healthdata-platform-infra) | **Shared Platform Infra**<br>`Spark 3.5 · MinIO · OTel LGTM · Synthea` | Composable Docker profiles powering end-to-end local reproducible pipelines | [Repo](https://github.com/pruthvi51/healthdata-platform-infra) |
+| Repository | Focus & Core Engine | Key Measured Results |
+|---|---|---|
+| [**CareLake**](https://github.com/pruthvi51/carelake) | **Medallion Lakehouse**<br>`PySpark Bronze · dbt · DuckDB · Iceberg` | **7.2x faster** queries vs SQLite; **4.8x** vs Pandas; **99.8%** leakage reduction |
+| [**TenantFlow**](https://github.com/pruthvi51/tenantflow) | **Multi-Tenant Orchestration**<br>`PySpark Core · Airflow · Dynamic DSL` | **12 Hospitals**; **10M+ daily records**; Onboarding **2 hrs** (vs 3 wks); **+34%** Spark efficiency |
+| [**ReconX**](https://github.com/pruthvi51/reconx) | **Data Reconciliation Engine**<br>`PySpark Diff · SQLGlot AST (5 Dialects)` | **50M+ rows in <90s**; **100% precision & recall** across 12 faults; **-85%** manual overhead |
+| [**SQLSage**](https://github.com/pruthvi51/sqlsage) | **Enterprise NL-to-SQL Agent**<br>`AST Grammar Masking · Steiner Trees` | **84.2% accuracy**; **0% hallucinations**; **68% context reduction**; **41% repair rate** |
+| [**DocForge**](https://github.com/pruthvi51/docforge) | **Clinical Document Intelligence**<br>`Deterministic Cascades · FHIR R4` | **91.4% F1-score**; **-73% clinician review** via Platt calibration; **500k+ pages/mo** |
+| [**Infra Stack**](https://github.com/pruthvi51/healthdata-platform-infra) | **Shared Platform Infra**<br>`Spark 3.5 · MinIO · OTel LGTM · Synthea` | Composable Docker profiles powering end-to-end local reproducible pipelines |
 
 ---
 
